@@ -1,0 +1,46 @@
+# =====================================================================
+# E5 - Consoles | .gitignore do Repositório Público (Somente Docs)
+# O executável E5-Consoles-v1.0.exe deve ser publicado na aba Releases!
+# =====================================================================
+
+# Executáveis e Pacotes (publique na aba GitHub Releases, não nos commits)
+*.exe
+*.zip
+*.7z
+*.rar
+dist/
+build/
+
+# Código-fonte privado e ambientes locais (caso misture acidentalmente)
+.venv/
+venv/
+__pycache__/
+target/
+python_app/
+rust_core/
+*.py
+*.rs
+*.bat
+*.sh
+*.spec
+
+# Chaves, credenciais, ROMs e backups pessoais
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credentials*
+roms/
+userdata/
+bios/
+_lixeira_e5/
+*.bak
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
