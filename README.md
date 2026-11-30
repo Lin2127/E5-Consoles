@@ -194,3 +194,16 @@ O **E5 - Consoles** é um aplicativo desktop gratuito e sem fins comerciais para
   <strong>Copyright © 2026 Lin Silva. All rights reserved.</strong><br>
   Released under the <a href="LICENSE">PolyForm Noncommercial License 1.0.0</a> — Strictly Non-Commercial.
 </p>
+
+
+## 📸 Pré-visualização do Sistema / Preview
+
+<p align="center">
+  <img src="assets/studio-preview.png" alt="Studio 2D & 3D" width="48%"/>
+  <img src="assets/scraper-preview.png" alt="Scraper Online" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="assets/simulator-preview.png" alt="Simulador ES5" width="48%"/>
+  <img src="assets/simulator-preview2.png" alt="Simulador ES5 (Grade)" width="48%"/>
+</p>
