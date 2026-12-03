@@ -44,3 +44,9 @@ desktop.ini
 .vscode/
 .idea/
 *.log
+
+Cargo.toml
+Cargo.lock
+pyproject.toml
+requirements.txt
+.cargo/
